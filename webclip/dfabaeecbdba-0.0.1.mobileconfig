@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>Icon</key>
+			<data>iVBORw0KGgoAAAANSUhEUgAAAEMAAABDCAYAAADHyrhzAAAEM0lEQVR4AeyYv08bMRTHH2XqL6VSpE5lzRzo1oEI/gOywNgFlS0ZWFGFujIkY/8DWMJQdQVd90LmdMyA2qlSpa7UX8hLXu5sn+1cVOXOKF/O9r339btPjB3yhOLPlECEMUVBNIVxf//5vsoCkykMdKquCEOsgAgjwhAERDOujAhDEBDNuDIiDEFANOPKsMEYDsfU71+VXkkyEhgem5mVkSQ/qNu9KL0uL28fCYjfGRjiXuWazjCaG8+os/t6TqvQbzVeOr+pzjBqT9dpb/MV9fY3Vkbv39Wp/ny9eBjJ6A99/HJHuDq7/8fA4fgvffp6R4Pb385VWFdGs0HU2pp5AcQqANGBSD/L7KlmLSsMgDg9Wi0gJhAnh0R7u7MH17WsMJCwSkBsINo7eBq7cmEgvWggKLp/9YtMwp8j5vURPNN7BP40sCJcQGAuJxgILAoIF929GJNJvvsSe8rN0hcEntEZBoIXBSKLbjaa1DnoZNTaaj2cWK5ApCdqhEJAIM8LBhJCgciiAeLk8IR6x72MTo9O1QnmBkR6ojYoFARyvWEgyReILJpBtHfasMoIK8MFiPRkk0VAwCMIBhJdgcii80DAF8oDIj0RDy0KAh7BMJCcB0QW7QoCvpAJiPREHFQECPgsBAMGNiB81PmCgC+kA8KeuA8VBQJeC8OAiQkIH3W1FzUa/1RfGp33qe+p4WhI9Vod0zycMuyJgSJBwK8QGDDSAcE4lNwk1D3rzsujP7gewGZORYOAeWEwYGYDgvtFaRkgUFuhMGDIQDoHpD5QLUc+H7FRk6sKh4GJAaR3TOoD1XLk+r8GavGRH4yRsj7P0Y26zy+XePj55ITGck2Wqx8MFHKm3Gy6Uvf55RIPL5+c0FiuyXL1g8FGDdVQewLp9FbdS784nr81S/fT8ehzTHoOm79LLLwNCoOBh1J7Aumk+xKF4/mbpnRfVxzHpOew+bvE6uaajIXBmCSX7RJhiHc0DIbtlMCmKSYIbprmsPmnc2yxmsLCYGASnAI6yd1eM6HzkGkOm386xxarKSQMhmmnx26u2+01ExuHTN7YUI1Jkxuc6xI7SZGXMBiYLL1zc1+328sZ89ombz6JbPmc6xKr8QmDoTEqw9CKwlgO+jAY6V0b/1+wsIktUqvJ+7vFNJ1ji7XYhMHAA+tOEox57uCZ2kze15nI2UA6xxY7y8q0/GDwbo1TwyR5mnA8j+X1UR7H+Pi7xMI7R34weLfmk0N3lacJx/NYXh/FcozOG2Ps5RuL+Bz5wcgxW/XbEYZ4B60whmqX7qtToiz6lnPKWGEkapfuqhOiLBrknDJWGGIFVaKZgdFsvqFOZ7f02t7GGT7/HmdgtFoN6vX2S692e3OehOplYKixyr4iDPHWRxgVhyEef74ZV4bgEWFEGIKAaMaVEWEIAqI5XRlrax/Wqiww+QcAAP//ckbQ2wAAAAZJREFUAwBa7LTSWl51KAAAAABJRU5ErkJggg==</data>
+			<key>IgnoreManifestScope</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>易信通</string>
+			<key>PayloadDescription</key>
+			<string>Configuration Payload description</string>
+			<key>PayloadDisplayName</key>
+			<string>PakePayload</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.webClip.managed.E0736409-C08F-4F54-86DA-B8E5CD9DC6F5</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>E0736409-C08F-4F54-86DA-B8E5CD9DC6F5</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Precomposed</key>
+			<false/>
+			<key>URL</key>
+			<string>http://psrs-tool.top:3010</string>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>PakePlus-iOS-dfabaeecbdba</string>
+	<key>PayloadIdentifier</key>
+	<string>com.pakeplus.ios.23014396-AA45-42E3-AB8D-B8E5CD9DC6F5</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>6E3BF4EB-11D9-4F2E-8DE8-B8E5CD9DC6F5</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
